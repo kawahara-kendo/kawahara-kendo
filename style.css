@@ -59,15 +59,27 @@ h2{
     padding-left:10px;
 }
 
+.instructor-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
 .card-grid{
     display:grid;
     grid-template-columns:repeat(2, 1fr);
     gap:20px;
 }
 
+.practice-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
 .card{
-    flex:1;
-    min-width:250px;
+    width:100%;
+    min-width:0;
 
     background:white;
 
@@ -175,4 +187,13 @@ footer{
     .hero h1{
         font-size:2rem;
     }
+
+    .instructor-grid{
+        grid-template-columns:1fr;
+    }
+
+    .practice-grid{
+        grid-template-columns:1fr;
+    }
+
 }
