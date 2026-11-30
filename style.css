@@ -77,6 +77,10 @@ h2{
     gap:20px;
 }
 
+.calendar-btn{
+    margin-top:20px;
+}
+
 .card{
     width:100%;
     min-width:0;
